@@ -23,8 +23,11 @@ Pair the mBot using the command line:
 
 ```
 sudo apt-get install bluetooth bluez-utils bluez-firmware bluez-tools blueman
+
 sudo /etc/init.d/bluetooth start
+
 hcitool scan #to get device address
+
 sudo bluez-simple-agent hci0 {device_address}
 ```
 

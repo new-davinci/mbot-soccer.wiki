@@ -48,6 +48,7 @@ rfcomm0 {
 ```
 
 * Restart Bluetooth
+* sudo rfcomm connect 0
 * Test connection `screen /dev/rfcomm0`
 
 Install the application using the instructions in the [README.md](https://github.com/EmergingTechnologyAdvisors/mbot-soccer/blob/master/README.md)
